@@ -1,0 +1,36 @@
+# Compiled class files & Maven build artifacts
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Node dependencies & Vite build outputs
+**/node_modules/
+**/dist/
+**/build/
+.npm/
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Database / H2 files
+*.db
+*.h2.db
